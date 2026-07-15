@@ -1,4 +1,7 @@
-﻿## IMPORTANT!
+edited by gooficat to add lin advance
+ 
+ 
+ ## IMPORTANT!
 **THIS IS NOT THE FULL/ORIGINAL MARLIN FIRMWARE** :
 * Configuration samples folder was deleted
 * All changes in the default configuration files were marked with the label: "Customized DBP"
